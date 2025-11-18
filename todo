@@ -1,0 +1,3 @@
+data_processor.py : handling pq with multiple types such as MCQ and evaluate in thesame exam
+data_processor.py : extract year from fileName function should be able to extract older years not just 2020 below, and recognise sessions e.g 2020/2021 and handle scenarios where for example the question context a word problem that has a year
+data_processor.py : for splitquestions function, what if I have something like a 1. 5 as a value in the question, the regex should match a new line starting with like 1. , but perfect but better
